@@ -41,3 +41,12 @@ class BancoDeDadosLocal():
                     )
                 """
             )
+            cursor.execute(
+                """
+                    CREATE TABLE IF NOT EXISTS sessoes (
+                        token TEXT PRIMARY KEY,
+                        usuario_id INTEGER NOT NULL,
+                        criada_em TEXT NOT NULL
+                    )
+                """
+            )

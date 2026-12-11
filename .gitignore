@@ -10,3 +10,6 @@ techlog.db
 
 # Arquivo de testes HTTP (opcional, mas recomendado)
 chamados.http
+
+# Cache do PyTest
+.pytest_cache/
